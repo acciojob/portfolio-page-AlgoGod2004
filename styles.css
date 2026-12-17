@@ -1,2 +1,7 @@
 
 /* Your CSS Code here. */
+img{
+object-fit:contain;
+	height:100px;
+	width:100px;
+}
